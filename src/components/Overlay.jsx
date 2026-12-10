@@ -54,7 +54,7 @@ export default function Overlay() {
           <h2 className="font-display text-5xl font-bold mb-6 tracking-tight">Sculpting Raw Data.</h2>
           <div className="space-y-4 text-textSec leading-relaxed text-xl font-light">
             <p>
-              I am deeply passionate about <strong>machine learning, constraint optimization, and data analytics</strong>. My flagship project is a production-grade constraint optimization system awarded a <strong>Government of India Copyright Certificate</strong>.
+              I am deeply passionate about <strong>machine learning, constraint optimization, and data analytics</strong>. My flagship project is an academic timetable generator awarded a <strong>Government of India Copyright Certificate</strong>.
             </p>
             <p>
               Currently navigating the digital frontier at G.H. Raisoni College of Engineering, Nagpur, seeking opportunities where algorithmic thinking resolves real-world chaos.
@@ -76,7 +76,7 @@ export default function Overlay() {
           </span>
           <h3 className="font-display text-4xl font-bold mb-4 leading-tight">NEP-2020 Timetable Generator</h3>
           <p className="text-textSec text-lg leading-relaxed mb-8 font-light">
-            A production-grade constraint optimization system generating conflict-free academic timetables fully compliant with India's NEP-2020 guidelines. Models faculty workload and room capacities as hard mathematical constraints.
+            An academic timetable generator for NEP-2020 course planning. It uses OR-Tools CP-SAT to schedule classes around faculty workload and room capacity.
           </p>
           <div className="flex gap-3 flex-wrap">
             {['Python', 'CP-SAT', 'OR-Tools'].map(tech => (
